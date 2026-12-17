@@ -1,135 +1,52 @@
-# Ocean View Games | Game Development & Unity Engineering
+# Ocean View Games
 
-[Ocean View Games](https://oceanviewgames.co.uk) is a UK-based, engineering-led game development studio.
+**Senior Unity engineering from a small UK studio.** We build games and interactive products, port and optimise them for mobile, and rescue projects that need experienced hands.
 
-We work with studios, publishers, organisations and brands to **build new games and interactive products, improve existing projects, and solve difficult technical problems**.
+Ocean View Games Ltd is registered in London (company no. 13011771) and is a member of [Ukie](https://ukie.org.uk), the UK games industry trade body.
 
-Our senior developers have experience across commercial games, educational software, mobile, PC and web, with previous work involving **Jagex, BBC, Cambridge University Press and the Museum of London**.
+## Who you work with
 
-## What We Do
+There are no account managers and no junior team behind the pitch. You talk directly to the engineers writing the code.
 
-### 🎮 Game Development
+- **David Edgecombe**, Director and Principal Unity Engineer. 12 years in game development. Specialises in Unity architecture, mobile performance and memory/thermal optimisation, and shipping production-quality builds. Previously a developer on the RuneScape Mobile team at Jagex (2017 to 2019).
+- **Adam Kaye**, Lead Unity Engineer. 14 years in game development. Specialises in gameplay systems, AI and rapid prototyping. ([GitHub](https://github.com/OVG-Adam))
 
-We design and build games and interactive experiences from prototype through to release.
+When a project needs more capacity, we bring in senior contractors we have worked with before.
 
-* [Game Development](https://oceanviewgames.co.uk/services/gamedevelopment)
-* [2D Game Development](https://oceanviewgames.co.uk/services/2d-game-development)
-* [Educational Games](https://oceanviewgames.co.uk/services/educationalgames)
+## What we do
 
-### 🤝 Co-Development
+- **Unity game development:** full-cycle builds, from prototype to launch, on mobile, PC and WebGL
+- **Co-development:** senior Unity engineers embedded in your existing team
+- **Mobile porting and performance:** profiling, thermal and memory work, crash resolution
+- **Educational and serious games:** for universities, charities and research teams
+- **Legacy modernisation:** Unity version upgrades and Flash-to-HTML5 rebuilds
+- **Technical audits:** a fixed-scope review of an existing Unity project, with a prioritised plan
+- **Browser games:** lightweight HTML5 games and activities built with PixiJS
 
-Experienced developers working alongside existing teams to deliver features, increase capacity, solve technical problems and help projects reach key milestones.
+## Selected work
 
-* [Co-Development](https://oceanviewgames.co.uk/services/codevelopment)
+- **Domi Online:** lead engineering on a Unity MMORPG built on FishNet networking
+- **When Ski Lifts Go Wrong:** Unity 6 upgrade and mobile port for Hugecalf Studios
+- **Pocket Factory:** a merge game for Mojo Games, built in two months and launched on iOS and Android
+- **Nova Blast:** an Android port and level tools for Foil Hat Games' mobile puzzle game, then a Unity 6 upgrade that cut the download by about 50MB
 
-### ⚙️ Optimisation & Technical Support
+Before founding Ocean View Games, our engineers worked on educational projects for the BBC, Cambridge University Press and the Museum of London at a previous agency.
 
-We investigate performance problems, difficult bugs and architectural issues in existing projects.
+More case studies: [oceanviewgames.co.uk/projects](https://oceanviewgames.co.uk/projects)
 
-Our work includes:
+## Open source
 
-* CPU and GPU profiling
+We publish MIT-licensed Unity toolkits from our own production work. See [oceanviewgames.co.uk/open-source](https://oceanviewgames.co.uk/open-source).
 
-* Memory optimisation
+## Tech
 
-* Mobile performance and thermal profiling
+Unity · Unity 6 · C# · FishNet · WebGL · PixiJS · TypeScript
 
-* Architecture improvements
+## Get in touch
 
-* Crash and stability investigation
-
-* Codebase modernisation
-
-* [Performance Optimisation](https://oceanviewgames.co.uk/services/performanceoptimization)
-
-* [Unity Technical Audits](https://oceanviewgames.co.uk/services/technical-audit)
-
-### 📱 Porting & Modernisation
-
-We help bring existing games and interactive products to new platforms or modern technology.
-
-This includes mobile porting, platform migration and modernisation of legacy projects such as Flash applications.
-
-* [Mobile Development & Porting](https://oceanviewgames.co.uk/services/mobile)
-
-### 🧪 Prototyping & Technical Discovery
-
-For projects that are not yet ready for full production, we help clients validate ideas, investigate technical risks and establish realistic development plans before committing to a larger build.
-
-[View all services →](https://oceanviewgames.co.uk/services)
-
----
-
-## Selected Projects
-
-| Project                                                                                                       | Work                        | Highlights                                                                                            |
-| ------------------------------------------------------------------------------------------------------------- | --------------------------- | ----------------------------------------------------------------------------------------------------- |
-| [**Domi Online**](https://oceanviewgames.co.uk/case-studies/domi-online-unity-mmo)                            | Large-scale 3D RPG          | Technical leadership, gameplay architecture, optimisation and multiplayer engineering.                |
-| [**RuneScape Mobile**](https://oceanviewgames.co.uk/case-studies/mobile-game-porting-ui-optimization)         | Mobile Port                 | OVG founder David Edgecombe worked at Jagex on adapting RuneScape's interface and systems for mobile. |
-| [**Fire of London**](https://oceanviewgames.co.uk/case-studies/educational-game-modernization-fire-of-london) | Educational / Modernisation | Modernisation of legacy Flash educational content created for the Museum of London.                   |
-| [**Navigo**](https://oceanviewgames.co.uk/case-studies/navigo-multilanguage-educational-game)                 | Educational                 | Multi-language learning game and Serious Games Society award winner.                                  |
-| [**Nova Blast**](https://oceanviewgames.co.uk/case-studies/nova-blast-sdk-modernisation-porting)              | Mobile                      | SDK modernisation and Android compatibility work.                                                     |
-| [**Pocket Factory**](https://oceanviewgames.co.uk/case-studies/pocket-factory-mobile-strategy-design)         | Mobile Strategy             | Game systems, procedural generation and mobile development.                                           |
-
-[View all case studies →](https://oceanviewgames.co.uk/case-studies)
-[View all projects →](https://oceanviewgames.co.uk/projects)
-
----
-
-## Technical Expertise
-
-Our day-to-day development work includes:
-
-`Unity` · `C#` · `Unity 6` · `URP` · `Addressables` · `WebGL` · `PlayFab`
-
-Alongside:
-
-* Gameplay architecture
-* Development tooling
-* Mobile optimisation
-* Profiling and debugging
-* Platform integrations
-* Legacy modernisation
-* Multiplayer systems
-* Build and deployment pipelines
-
-Explore our [technology guides →](https://oceanviewgames.co.uk/technologies)
-
----
-
-## Technical Writing
-
-We publish practical articles based on the problems we encounter while building and supporting real projects.
-
-* [Designing Mobile UI for Complex Games: Lessons from RuneScape and MMOs](https://oceanviewgames.co.uk/blog/posts/mobile-ui-design-complex-games)
-* [Procedural Generation on Mobile: Balancing Complexity and Performance](https://oceanviewgames.co.uk/blog/posts/procedural-generation-mobile-performance)
-* [Building Infinite Progression Systems in Unity](https://oceanviewgames.co.uk/blog/posts/building-infinite-progression-systems-unity)
-* [Building Reusable Game Frameworks in Unity](https://oceanviewgames.co.uk/blog/posts/building-reusable-game-frameworks)
-
-[Read the OVG blog →](https://oceanviewgames.co.uk/blog)
-
----
-
-## Free Game Development Resources
-
-We also build tools to help teams plan and evaluate projects before development begins.
-
-* [Game Development Cost Estimator](https://oceanviewgames.co.uk/resources/game-development-cost-estimator)
-* [Game Engine Comparison](https://oceanviewgames.co.uk/resources/game-engine-comparison)
-* [Porting Feasibility Checker](https://oceanviewgames.co.uk/resources/porting-feasibility-checker)
-* [Game Development Timeline Estimator](https://oceanviewgames.co.uk/resources/game-development-timeline-estimator)
-* [Game Development Brief Builder](https://oceanviewgames.co.uk/resources/game-development-brief-builder)
-
-[View all resources →](https://oceanviewgames.co.uk/resources)
-
----
-
-## Work With Ocean View Games
-
-If you're building a new game, need additional development capacity, or have an existing project with a technical problem that needs solving, we'd be happy to discuss it.
-
-🌍 **[oceanviewgames.co.uk](https://oceanviewgames.co.uk)**
-💼 **[LinkedIn](https://www.linkedin.com/company/ocean-view-games)**
-⭐ **[Clutch](https://clutch.co/profile/ocean-view-games)**
-📋 **[GoodFirms](https://www.goodfirms.co/company/ocean-view-games)**
-✍️ **[DEV Community](https://dev.to/oceanviewgames)**
+- Website: [oceanviewgames.co.uk](https://oceanviewgames.co.uk)
+- Email: [info@oceanviewgames.co.uk](mailto:info@oceanviewgames.co.uk)
+- Start a project: [oceanviewgames.co.uk/contact](https://oceanviewgames.co.uk/contact)
+- Reviews: [Clutch](https://clutch.co/profile/ocean-view-games) · [GoodFirms](https://www.goodfirms.co/company/ocean-view-games)
+- Writing: [DEV.to](https://dev.to/oceanviewgames) · [Hashnode](https://hashnode.com/@oceanviewgames)
+- [LinkedIn](https://www.linkedin.com/company/ocean-view-games)
